@@ -1,0 +1,16 @@
+#container{
+    height: 600px;
+    width: 80%;
+    border: 2px solid black;
+    background-color: rgb(237, 150, 164);
+    display: grid;
+    grid-template-rows: auto;
+
+}
+.info{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    color: white;
+    text-align: center;
+}

@@ -1,0 +1,14 @@
+*{
+    font-family: 'Courier New' ;
+}
+h1{
+ color:#b174e4 ;   
+}
+.userbtn{
+    background-color: aqua;
+}
+
+#searchbtn{
+    background-color: black;
+    color: white;
+}

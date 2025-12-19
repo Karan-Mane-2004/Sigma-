@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Question</title>
+</head>
+<table border="black">
+    <caption>Student Information</caption>
+
+    <tr>
+        <th rowspan="6">Info</th>
+        <th rowspan="2">Name</th>
+        <th colspan="2">Address</th>
+    </tr>
+    <tr>
+        <td>City</td>
+        <td>House</td>
+    </tr>
+
+
+    <tr>
+
+        <td>A</td>
+        <td>Delhi</td>
+        <td>1</td>
+    </tr>
+    <tr>
+
+        <td>B</td>
+        <td>Mumbai</td>
+        <td>2</td>
+    </tr>
+    <tr>
+
+        <td>C</td>
+        <td>Kolkata</td>
+        <td>3</td>
+    </tr>
+    <tr>
+
+        <td>D</td>
+        <td>Pune</td>
+        <td>4</td>
+    </tr>
+
+</table>
+<br><br><br>
+<hr>
+<hr>
+<!-- Recreate the following form  -->
+<form action="/server">
+    <div>
+        <label for="Name">Name</label>
+        <input type="text" id="Name" name="Name">
+    </div>
+    <br><br>
+    <div>
+        <label for="gender">gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">female</label>
+    </div><br><br>
+    <div>
+        <label for="Country">Country</label>
+        <select name="Country" id="Country">
+            <option value="Ind">India</option>
+            <option value="Nep">Nepal</option>
+            <option value="USA">USA</option>
+            <option value="Can">Canada</option>
+        </select>
+    </div><br><br>
+    <div>
+        <label for="Message">Message:</label><br>
+        <textarea name="Message" id="Message" cols="20" rows="4"></textarea>
+    </div>
+    <br><br>
+    <div>
+        <input type="checkbox" name="newsletter" id="newsletter">
+        <label for="newsletter"> Subscribe?</label>
+    </div><br><br>
+    <button>Submit</button>
+</form>
+<br><br>
+<hr>
+<br><br>
+<form action="/server">
+    <h2>Feedback Form</h2>
+    <br>
+    <div>
+        <label for="Name">Name:</label>
+        <input type="text" id="Name" name="Name" placeholder="write your name">
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="write your email">
+    </div>
+    <br><br>
+    <div>
+        <label for="Message">Message:</label><br>
+        <textarea name="Message" id="Message" cols="15" rows="4"></textarea>
+    </div><br>
+    <div>
+        <label for="radio">Rating us out of 5:</label><br>
+        <input type="radio" name="rating" id="one" value="one">
+        <label for="one">1</label><br>
+        <input type="radio" name="rating" id="two" value="two">
+        <label for="two">2</label><br>
+        <input type="radio" name="rating" id="three" value="three">
+        <label for="three">3</label><br>
+        <input type="radio" name="rating" id="four" value="four">
+        <label for="four">4</label><br>
+        <input type="radio" name="rating" id="five" value="five">
+        <label for="five">5</label><br>
+    </div>
+    <br>
+    <button>Send your Message!</button>
+</form>
+
+<body>
+
+</body>
+
+</html>

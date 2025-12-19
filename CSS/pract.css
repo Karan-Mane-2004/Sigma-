@@ -1,0 +1,19 @@
+.loader{
+    border: 16px solid white;
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    animation: spin 2s linear 0s infinite;
+    /* animation-direction: no; */
+}
+@keyframes spin{
+    0% {
+        transform: rotate(0deg);
+        border-color: white;
+    }
+    100% {
+        transform: rotate(360deg);
+        border-color: brown;
+
+    }
+}

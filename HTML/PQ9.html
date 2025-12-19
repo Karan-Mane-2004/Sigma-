@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Question 9</title>
+</head>
+
+<body>
+    <h2>Registration form</h2>
+    <form action="/server">
+        <div>
+
+            <label for="First Name"></label>
+            <input type="text" id="First Name" name="First Name" placeholder="First Name">
+            <label for="Last Name"></label>
+            <input type="text" id=" Last Name" name="Last Name" placeholder="Last Name">
+        </div><br>
+        <div>
+            <label for="gender"> Please select your gender :
+            </label>
+            <select name="gender" id="gender">
+
+                <option value="m">male</option>
+                <option value="f">female</option>
+                <option value="o">others</option>
+            </select>
+        </div>
+        <div>
+            Do you agree to all terms of service?
+            <input type="checkbox" id="tos_agree" name="tos_agree">
+            <label for="tos_agree">Yes, I agree.</label>
+            <br>
+            <button>Register</button>
+        </div>
+
+    </form>
+
+</body>
+
+</html>

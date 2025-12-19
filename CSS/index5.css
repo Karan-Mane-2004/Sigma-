@@ -1,0 +1,18 @@
+/* div{
+    height: 50px;
+    width: 300px;
+    text-align: center;
+    background-color: #7aa874;
+    margin: 10px auto;
+    box-shadow: 2px 2px 8px yellow ;
+} */
+
+div{
+    width: 400px;
+    height: 200px;
+    background-color: #7aa874;
+    margin: 10px auto;
+    background-image: url(image.jpeg);
+    background-size: cover;
+    color: red;
+}

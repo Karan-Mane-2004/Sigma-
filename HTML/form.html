@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms in html </title>
+</head>
+
+<body>
+    <form action="/action">
+        <div>
+            <label for="username">Username:</label>
+            <input type="text" placeholder="Enter username" id="username" name="user">
+        </div>
+        <div>
+            <label for="password">Password:</label>
+            <input type="password" placeholder="Enter password" id="password" name="pass">
+        </div>
+
+        <button type="submit">Submit</button>
+
+    </form>
+    <hr>
+    <!-- To practice Name and action attribute -->
+    <form action="https://www.youtube.com/">
+        <input type="text" placeholder="searh in youtube" name="searh_query">
+        <button>search</button>
+    </form>
+    <hr>
+    <!-- TO crate a search option that redirects its search reuest to google -->
+    <form action="https://www.google.com/search">
+        <input type="text" name="q" placeholder="search in google">
+        <button>search</button>
+    </form>
+    <hr>
+    <form action="https://www.redhat.com/en">
+        <input type="text" name="interactive-labs" placeholder="search i redhatlab">
+        <button>search</button>
+    </form>
+    <hr>
+    <hr>
+    <!-- Checkbo element practice -->
+    <form action="/server">
+        <input type="checkbox" id="age" name="age">
+        <label for="age">I am 18+</label>
+        <button>submit</button>
+        <div>
+            <input type="radio" id="apple" name="fruit" value="apple">
+            <label for="apple">apple</label>
+            <input type="radio" id="banana" name="fruit" value="banana">
+            <label for="banana">banana</label>
+            <input type="radio" id="mango" name="fruit" value="mango">
+            <label for="mango">mango</label>
+            <input type="radio" id="chicku" name="fruit" value="chicku">
+            <label for="chicku">chicku</label>
+        </div>
+        <br><br>
+        <div>
+            Choose your subjects:
+            <input type="checkbox" id="math" name="subjects" value="math">
+            <label for="math">math</label>
+            <input type="checkbox" id="science" name="subjects" value="science">
+            <label for="science">science</label>
+            <input type="checkbox" id="english" name="subjects" value="english">
+            <label for="english">english</label>
+            <input type="checkbox" id="marathi" name="subjects" value="marathi">
+            <label for="marathi">marathi</label>
+        </div>
+        <br><br>
+        <!-- Dropdown menu  using select element-->
+        <div>
+            <select name="proffesion" id="proffesion">
+                <option>select your option</option>
+                <option value="stud">student</option>
+                <option value="dev">developer</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <label for="vol">select your volume</label>
+            <input type="range" id="vol" min="0" max="100" name="vol" step="5">
+        </div>
+        <br>
+        <hr>
+        <label for="feedback">Please give your valuable feedback</label>
+        <textarea id="feedback" name="feedback" placeholder="write yor feed back here"></textarea>
+    </form>
+
+
+</body>
+
+</html>
